@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+
+# Cypress outputs
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+cypress/reports/
+cypress/results/
+
+# Logs and reports
+*.log
+logs/
+reports/
+allure-results/
+allure-report/
+coverage/
+junit/
+
+# Environment and secrets
+.env
+.env.*
+
+# Build and temp files
+dist/
+build/
+tmp/
+temp/
+*.tsbuildinfo
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+package-lock.json
+yarn.lock
